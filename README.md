@@ -29,7 +29,7 @@ This repo includes a **100-row synthetic Indian quick-commerce dataset** (`datas
 
 ### Option A — Run instantly with Python 3 (Zero dependencies!)
 ```bash
-git clone https://github.com/deskkitindia/data-analytics-sql-dsa-kit-2027.git
+git clone https://github.com/deskkitindia-arch/data-analytics-sql-dsa-kit-2027.git
 cd data-analytics-sql-dsa-kit-2027
 python scripts/run_sql_drills.py
 ```
