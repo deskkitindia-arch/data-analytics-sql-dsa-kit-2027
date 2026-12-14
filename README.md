@@ -4,9 +4,9 @@
 
 **100% synthetic Indian e-commerce CSV dataset, 5 runnable SQLite interview drills, dark-mode Excel/Google Sheets formulas, A/B testing SRM diagnostics, and a 14-pattern DSA spaced-repetition system — built for 2027 freshers (B.Tech, B.Com, BBA, MBA & career switchers).**
 
-[![Free Data Analytics Starter](https://img.shields.io/badge/FREE_%E2%82%B90-Data_Analytics_Sandbox-10B981?style=for-the-badge)](https://topmate.io/deskkitindia/2446807)
-[![Free DSA Starter](https://img.shields.io/badge/FREE_%E2%82%B90-25_DSA_Patterns_Starter-2563EB?style=for-the-badge)](https://topmate.io/deskkitindia/2454293)
-[![Excel & Google Sheets](https://img.shields.io/badge/Works_In-Excel_%26_Google_Sheets-0F766E?style=for-the-badge)](#)
+[![MIT License](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
+[![Python 3](https://img.shields.io/badge/Python-Zero_Dependencies-2563EB?style=for-the-badge)](#-run-all-5-sql-interview-drills-in-10-seconds)
+[![Excel & Google Sheets](https://img.shields.io/badge/Works_In-Excel_%26_Google_Sheets-0F766E?style=for-the-badge)](#-2-universal-excel--google-sheets-architecture-zero-macros-zero-_xlfn)
 [![SQLite Ready](https://img.shields.io/badge/SQL-SQLite_3_Verified-F59E0B?style=for-the-badge)](#-run-all-5-sql-interview-drills-in-10-seconds)
 
 </div>
@@ -19,7 +19,7 @@ Most fresher **Data Analyst**, **Business Analyst**, and **SDE** prep breaks dow
 1. **Textbook clean CSVs & static screenshots** instead of real messy Indian data (city typos, mixed `₹`/`Rs.` currency strings, duplicate orders, COD return leaks, and Sample Ratio Mismatch traps).
 2. **Solving 200+ random LeetCode questions** without pattern grouping or spaced-repetition review dates.
 
-This repository gives you **immediately runnable free practice files** right here on GitHub — plus direct links to our **FREE `₹0` Excel & Google Sheets Starter Kits** so you can build recruiter-ready workbooks with zero Power BI lock-in and zero macros.
+This open-source repository gives you **immediately runnable practice files** with zero sign-up: a 100-row synthetic Indian quick-commerce CSV, 5 verified SQLite interview queries, a zero-dependency Python SQL runner, cross-platform messy CSV cleaning formulas, an A/B testing SRM diagnostic breakdown, and a 14-pattern DSA guide.
 
 ---
 
@@ -53,7 +53,7 @@ python scripts/run_sql_drills.py
 
 ---
 
-## 2. Dark-Mode Excel & Google Sheets Architecture (Zero Power BI, Zero `_xlfn.`)
+## 2. Universal Excel & Google Sheets Architecture (Zero Macros, Zero `_xlfn.`)
 
 Every dashboard in our kits uses **100% universal cross-platform formulas** (`SUMIFS` wildcard slicers, `TRIM/PROPER/SUBSTITUTE` dirty CSV QA, `COUNTIF` duplicate detection, `CHIDIST` SRM chi-square checks) so your portfolio runs identically in **Microsoft Excel 2016–365** and **free Google Sheets**.
 
@@ -98,23 +98,26 @@ Read the full breakdown, pattern trigger matrix, and OA input-constraint Big-O t
 
 ---
 
-## Download the Interactive Excel & Google Sheets Kits
+## Optional Companion Workbooks & Interview PDFs
 
-Start with either **FREE `₹0` Starter Kit** first (no credit card, instant download + Google Sheets `"Use Template"` link):
+Everything in this repository (the 100-row CSV, 5 runnable SQLite queries, Python runner, cleaning formulas, and 14-pattern DSA guide) is **100% open-source and MIT-licensed right here on GitHub**.
 
-| Kit | Free Starter (`₹0`) | Complete Full Pack |
+If you also want the pre-built interactive spreadsheets and formatted mobile-ready interview PDFs (not stored in this repo):
+
+| Resource | What's Exclusively Inside | Access |
 |---|---|---|
-| **Data Analytics & SQL Kit 2027** | **[Download FREE Starter (₹0)](https://topmate.io/deskkitindia/2446807)**<br>5-tab `.xlsx` + Google Sheets + 100-row CSV + 5 SQLite drills + 4-pg PDF | **[Unlock Full 13-Tab Kit (₹99 intro, reg ₹149)](https://topmate.io/deskkitindia/2446813)**<br>3 Dashboards (QuickCommerce P&L, 12×12 SaaS Cohorts, A/B Z-Test & SRM), 6 Indian CSVs, 30 SQLite drills, 50 Formulas, RFM/OLS Forecast + 12-pg PDF |
-| **Coding & 120 DSA Patterns Kit 2027** | **[Download FREE Starter (₹0)](https://topmate.io/deskkitindia/2454293)**<br>4-tab `.xlsx` + Google Sheets (Top 25 Patterns, 10 CS Core, Mini Job Tracker) + 3-pg Big-O PDF | **[Unlock Full 7-Tab Kit (₹149)](https://topmate.io/deskkitindia/2444879)**<br>120 DSA Patterns (`+3/+7/+21d` auto review), Live Dashboard, 100-Row Job CRM (`+7d` alerts), 40 CS Core, XYZ Resume Builder + 4-pg PDF |
+| **FREE Data Analyst Interview & Portfolio Pack (`₹0`)** | Pre-built interactive **5-tab Excel & Google Sheets Executive Dashboard** (683 live formulas), live A/B SRM checker, 15 auto-grading formulas + **instant-open 4-page Interview & XYZ Resume Bullets PDF** | [Free Pack (`₹0`)](https://topmate.io/deskkitindia/2446807) |
+| **Full 2027 Data Analyst Portfolio & 30-SQL Kit (`₹99`)** | **3 Resume-Ready Indian Case Studies** (QuickCommerce P&L, B2B SaaS `12×12` Cohort + MRR Waterfall, Growth Attribution + Z-Test/MDE), 6 synthetic Indian CSVs, **30 verified SQLite interview queries**, 50 formulas, RFM + OLS forecast + **12-page Playbook PDF (with Weak-vs-Strong XYZ Resume Bullets)** | [Full 3-Project Kit (`₹99`)](https://topmate.io/deskkitindia/2446813) |
+| **DSA 14-Pattern Spaced-Repetition Tracker (`₹0` / `₹149`)** | Auto `+3/+7/+21d` revision tracker, CS Core checklist & Job CRM in Excel & Google Sheets | [Free (`₹0`)](https://topmate.io/deskkitindia/2454293) · [Full (`₹149`)](https://topmate.io/deskkitindia/2444879) |
 
 ---
 
-## Connect with DeskKit India
+## Channels & Walkthroughs
 
-- **All Kits & Storefront:** [topmate.io/deskkitindia](https://topmate.io/deskkitindia)
-- **YouTube Shorts (15s SQL/Excel/DSA Breakdowns):** [youtube.com/@deskkitindia](https://www.youtube.com/@deskkitindia)
+- **YouTube (`@deskkitindia` — Excel, SQL & Portfolio Walkthroughs):** [youtube.com/@deskkitindia](https://www.youtube.com/@deskkitindia)
 - **Instagram & Threads:** [@deskkitindia](https://www.instagram.com/deskkitindia/) · [threads.com/@deskkitindia](https://www.threads.com/@deskkitindia)
 - **X (Twitter):** [@DeskkitIndia](https://x.com/DeskkitIndia)
 - **Pinterest Cheat Sheets:** [in.pinterest.com/deskkitindia](https://in.pinterest.com/deskkitindia/)
+- **Storefront:** [topmate.io/deskkitindia](https://topmate.io/deskkitindia)
 
 > *All datasets in this repository (`KiranKart`, `VayuCloud`, `DeccanPulse`) are 100% synthetic educational datasets built for interview and portfolio practice.*
