@@ -114,6 +114,8 @@ If you also want the pre-built interactive spreadsheets and formatted mobile-rea
 
 ## Channels & Walkthroughs
 
+
+- **5-Min End-to-End Video Walkthrough (Excel Cleaning + Live Dashboard + 5 SQLite Drills + XYZ Resume):** [Watch on YouTube](https://youtu.be/kt0NBUKobys)
 - **YouTube (`@deskkitindia` — Excel, SQL & Portfolio Walkthroughs):** [youtube.com/@deskkitindia](https://www.youtube.com/@deskkitindia)
 - **Instagram & Threads:** [@deskkitindia](https://www.instagram.com/deskkitindia/) · [threads.com/@deskkitindia](https://www.threads.com/@deskkitindia)
 - **X (Twitter):** [@DeskkitIndia](https://x.com/DeskkitIndia)
