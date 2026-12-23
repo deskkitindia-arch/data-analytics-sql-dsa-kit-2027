@@ -5,7 +5,7 @@
 **100% synthetic Indian e-commerce CSV dataset, 5 runnable SQLite interview drills, executive Excel/Google Sheets formulas (Botanical Quiet-Luxury design), A/B testing SRM diagnostics, and a 14-pattern DSA spaced-repetition system — built for 2027 freshers (B.Tech, B.Com, BBA, MBA & career switchers).**
 
 [![MIT License](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
-[![Live Google Sheets Demo](https://img.shields.io/badge/Try_Live_Sample-Google_Sheets_(No_Signup)-14362B?style=for-the-badge)](https://docs.google.com/spreadsheets/d/16tr7azlgiKoS3eK6VMTGNZSOnmacpp8CMDAdMb8I4xc/template/preview)
+[![Live Google Sheets Demo](https://img.shields.io/badge/Try_Live_Sample-Google_Sheets_(No_Signup)-14362B?style=for-the-badge)](https://docs.google.com/spreadsheets/d/16tr7azlgiKoS3eK6VMTGNZSOnmacpp8CMDAdMb8I4xc/edit?usp=sharing)
 [![Python 3](https://img.shields.io/badge/Python-Zero_Dependencies-2563EB?style=for-the-badge)](#-run-all-5-sql-interview-drills-in-10-seconds)
 [![SQLite Ready](https://img.shields.io/badge/SQL-SQLite_3_Verified-F59E0B?style=for-the-badge)](#-run-all-5-sql-interview-drills-in-10-seconds)
 
@@ -58,12 +58,12 @@ python scripts/run_sql_drills.py
 Every dashboard in our kits uses **100% universal cross-platform formulas** (`SUMIFS` wildcard slicers, `TRIM/PROPER/SUBSTITUTE` dirty CSV QA, `COUNTIF` duplicate detection, `CHIDIST` SRM chi-square checks) so your portfolio runs identically in **Microsoft Excel 2016–365** and **free Google Sheets**.
 
 <p align="center">
-  <a href="https://docs.google.com/spreadsheets/d/16tr7azlgiKoS3eK6VMTGNZSOnmacpp8CMDAdMb8I4xc/template/preview">
+  <a href="https://docs.google.com/spreadsheets/d/16tr7azlgiKoS3eK6VMTGNZSOnmacpp8CMDAdMb8I4xc/edit?usp=sharing">
     <img src="assets/01_google_sheets_dashboard.png" alt="KiranKart Quick-Commerce P&L & SLA Executive Dashboard in Excel and Google Sheets" width="780"/>
   </a>
 </p>
 
-> **Try it live right now (zero signup, 1-click Google Sheets preview):** [Open the interactive 5-tab Botanical Quiet-Luxury starter dashboard (`683` live formulas)](https://docs.google.com/spreadsheets/d/16tr7azlgiKoS3eK6VMTGNZSOnmacpp8CMDAdMb8I4xc/template/preview) or watch the [5-minute end-to-end walkthrough on YouTube](https://youtu.be/kt0NBUKobys).
+> **Try it live right now (zero signup, 1-click Google Sheets preview):** [Open the interactive 5-tab Botanical Quiet-Luxury starter dashboard (`683` live formulas)](https://docs.google.com/spreadsheets/d/16tr7azlgiKoS3eK6VMTGNZSOnmacpp8CMDAdMb8I4xc/edit?usp=sharing) or watch the [5-minute end-to-end walkthrough on YouTube](https://youtu.be/kt0NBUKobys).
 
 ### Automated Messy CSV Cleaning Pipeline (Zero Macros)
 ```excel
@@ -110,7 +110,7 @@ If you also want the pre-built interactive spreadsheets and formatted mobile-rea
 
 | Resource | What's Exclusively Inside | Access |
 |---|---|---|
-| **Live 5-Tab Google Sheets Sample (Zero Signup)** | Instant interactive browser copy of `Dash_Starter`, `Mini_Cleaning_Lab`, `Mini_AB_SRM_Check` & 15 auto-grading formulas (`683` live formulas) | [Open Live Sheet (Free)](https://docs.google.com/spreadsheets/d/16tr7azlgiKoS3eK6VMTGNZSOnmacpp8CMDAdMb8I4xc/template/preview) |
+| **Live 5-Tab Google Sheets Sample (Zero Signup)** | Instant interactive browser copy of `Dash_Starter`, `Mini_Cleaning_Lab`, `Mini_AB_SRM_Check` & 15 auto-grading formulas (`683` live formulas) | [Open Live Sheet (Free)](https://docs.google.com/spreadsheets/d/16tr7azlgiKoS3eK6VMTGNZSOnmacpp8CMDAdMb8I4xc/edit?usp=sharing) |
 | **FREE Data Analyst Interview & Portfolio Pack (`₹0`)** | Downloadable `.xlsx` + 5 SQLite drills + **instant-open 4-page Interview & XYZ Resume Bullets PDF** | [Free Pack (`₹0`)](https://topmate.io/deskkitindia/2446807) |
 | **Full 2027 Data Analyst Portfolio & 30-SQL Kit (`₹99`, `₹0` buyer fee)** | **3 Resume-Ready Indian Case Studies** (QuickCommerce P&L, B2B SaaS `12×12` Cohort + MRR Waterfall, Growth Attribution + Z-Test/MDE), 6 synthetic Indian CSVs, **30 verified SQLite interview queries**, 50 formulas, RFM + OLS forecast + **12-page Playbook PDF (with Weak-vs-Strong XYZ Resume Bullets)** | [Full 3-Project Kit (`₹99`)](https://topmate.io/deskkitindia/2446813) |
 | **DSA 14-Pattern Spaced-Repetition Tracker (`₹0` / `₹149`)** | Auto `+3/+7/+21d` revision tracker, CS Core checklist & Job CRM in Excel & Google Sheets | [Free (`₹0`)](https://topmate.io/deskkitindia/2454293) · [Full (`₹149`)](https://topmate.io/deskkitindia/2444879) |
