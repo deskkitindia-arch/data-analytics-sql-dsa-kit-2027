@@ -1,0 +1,101 @@
+order_id,order_date,month_key,customer_id,city,city_tier,channel,payment_mode,category,sku_name,units,mrp_inr,unit_price_inr,discount_pct,gross_rev_inr,cogs_inr,delivery_cost_inr,order_status,delivery_mins,customer_rating
+KK-2026-0001,2026-01-03,2026-01,KKC-006,Indore,Tier-2,Referral Link,COD,Fresh Staples,Basmati Aged Rice 2kg,1,310.0,297.6,0.04,297.6,238.48,85.48,Delivered,26,4.0
+KK-2026-0002,2026-01-03,2026-01,KKC-074,Delhi NCR,Tier-1,Referral Link,UPI,Organic Snacks,Roasted Makhana Peri-Peri,1,165.0,151.8,0.08,151.8,80.55,37.48,Delivered,14,4.6
+KK-2026-0003,2026-01-04,2026-01,KKC-010,Delhi NCR,Tier-1,Web Direct,UPI,Organic Snacks,Millet Jaggery Granola 400g,2,299.0,269.1,0.1,538.2,292.51,38.25,Delivered,17,4.0
+KK-2026-0004,2026-01-05,2026-01,KKC-063,Bengaluru,Tier-1,Mobile App,UPI,Organic Snacks,Dark Cacao Protein Bar x4,3,320.0,272.0,0.15,816.0,447.45,51.67,Returned,39,1.7
+KK-2026-0005,2026-01-06,2026-01,KKC-015,Hyderabad,Tier-1,Mobile App,Card,Home Care,Plant-Based Dish Liquid 1L,3,245.0,220.5,0.1,661.5,405.21,49.13,Delivered,34,3.6
+KK-2026-0006,2026-01-08,2026-01,KKC-008,Mumbai,Tier-1,Mobile App,UPI,Beverages,Coconut Water Pack x6,3,270.0,245.7,0.09,737.1,436.22,36.62,Delivered,17,4.7
+KK-2026-0007,2026-01-09,2026-01,KKC-012,Jaipur,Tier-2,Referral Link,Card,Fresh Staples,Farm Gir Cow Milk 1L,2,92.0,88.32,0.04,176.64,141.37,60.88,Delivered,34,3.3
+KK-2026-0008,2026-01-10,2026-01,KKC-087,Hyderabad,Tier-1,Mobile App,Card,Tech Accessories,Wired Earphones Mic Pro,1,599.0,563.06,0.06,563.06,295.84,49.54,Cancelled,36,2.1
+KK-2026-0009,2026-01-10,2026-01,KKC-008,Mumbai,Tier-1,WhatsApp Mini,Wallet,Personal Care,Niacinamide Gel Cleanser,3,399.0,375.06,0.06,1125.18,472.13,33.93,Delivered,13,4.9
+KK-2026-0010,2026-01-11,2026-01,KKC-058,Bengaluru,Tier-1,Mobile App,UPI,Organic Snacks,Roasted Makhana Peri-Peri,2,165.0,141.9,0.14,283.8,160.92,49.21,Cancelled,28,2.5
+KK-2026-0011,2026-01-11,2026-01,KKC-016,Delhi NCR,Tier-1,Referral Link,Card,Tech Accessories,Braided USB-C 65W Cable,3,399.0,375.06,0.06,1125.18,622.91,32.26,Delivered,16,4.3
+KK-2026-0012,2026-01-12,2026-01,KKC-009,Chennai,Tier-1,Web Direct,Wallet,Personal Care,Oat Ceramide Daily Lotion,2,375.0,318.75,0.15,637.5,321.26,31.92,Delivered,18,4.8
+KK-2026-0013,2026-01-14,2026-01,KKC-016,Delhi NCR,Tier-1,Mobile App,Wallet,Tech Accessories,Wired Earphones Mic Pro,2,599.0,551.08,0.08,1102.16,604.41,32.75,Delivered,21,4.6
+KK-2026-0014,2026-01-15,2026-01,KKC-085,Hyderabad,Tier-1,Web Direct,COD,Organic Snacks,Millet Jaggery Granola 400g,1,299.0,278.07,0.07,278.07,139.35,72.6,Delivered,42,2.7
+KK-2026-0015,2026-01-16,2026-01,KKC-066,Mumbai,Tier-1,WhatsApp Mini,UPI,Fresh Staples,Cold-Pressed Mustard Oil 1L,4,240.0,225.6,0.06,902.4,721.99,51.08,Delivered,41,2.5
+KK-2026-0016,2026-01-16,2026-01,KKC-011,Bengaluru,Tier-1,Mobile App,UPI,Fresh Staples,Unpolished Toor Dal 1kg,2,185.0,177.6,0.04,355.2,268.1,35.04,Delivered,16,4.4
+KK-2026-0017,2026-01-16,2026-01,KKC-049,Hyderabad,Tier-1,Mobile App,UPI,Tech Accessories,Wired Earphones Mic Pro,1,599.0,515.14,0.14,515.14,301.3,47.04,Delivered,31,2.6
+KK-2026-0018,2026-01-16,2026-01,KKC-045,Chandigarh,Tier-2,Referral Link,UPI,Home Care,Natural Citrus Room Mist,3,290.0,266.8,0.08,800.4,440.19,46.15,Delivered,24,4.8
+KK-2026-0019,2026-01-17,2026-01,KKC-036,Chennai,Tier-1,WhatsApp Mini,COD,Beverages,Coconut Water Pack x6,1,270.0,248.4,0.08,248.4,148.25,59.35,Delivered,17,4.6
+KK-2026-0020,2026-01-18,2026-01,KKC-050,Indore,Tier-2,Referral Link,UPI,Home Care,Eco Laundry Detergent 1.5L,2,425.0,382.5,0.1,765.0,461.5,46.92,Delivered,21,4.0
+KK-2026-0021,2026-01-18,2026-01,KKC-015,Hyderabad,Tier-1,WhatsApp Mini,Card,Home Care,Eco Laundry Detergent 1.5L,2,425.0,403.75,0.05,807.5,433.94,46.66,Delivered,33,3.6
+KK-2026-0022,2026-01-18,2026-01,KKC-091,Jaipur,Tier-2,Mobile App,COD,Fresh Staples,Cold-Pressed Mustard Oil 1L,2,240.0,220.8,0.08,441.6,342.48,69.99,Delivered,22,3.9
+KK-2026-0023,2026-01-18,2026-01,KKC-013,Pune,Tier-1,Mobile App,Wallet,Home Care,Natural Citrus Room Mist,3,290.0,261.0,0.1,783.0,442.29,48.54,Cancelled,38,2.8
+KK-2026-0024,2026-01-19,2026-01,KKC-003,Bengaluru,Tier-1,WhatsApp Mini,UPI,Tech Accessories,Wired Earphones Mic Pro,1,599.0,509.15,0.15,509.15,308.01,36.89,Delivered,25,4.9
+KK-2026-0025,2026-01-19,2026-01,KKC-013,Pune,Tier-1,Mobile App,Card,Organic Snacks,Millet Jaggery Granola 400g,3,299.0,269.1,0.1,807.3,420.6,49.5,Delivered,33,3.5
+KK-2026-0026,2026-01-19,2026-01,KKC-024,Pune,Tier-1,Web Direct,COD,Fresh Staples,Farm Gir Cow Milk 1L,5,92.0,84.64,0.08,423.2,329.79,60.19,Delivered,12,5.0
+KK-2026-0027,2026-01-20,2026-01,KKC-054,Pune,Tier-1,Web Direct,Card,Organic Snacks,Millet Jaggery Granola 400g,4,299.0,278.07,0.07,1112.28,595.15,34.05,Delivered,24,4.0
+KK-2026-0028,2026-01-20,2026-01,KKC-002,Hyderabad,Tier-1,Referral Link,UPI,Tech Accessories,20W Fast Wall Adapter,3,699.0,608.13,0.13,1824.39,1092.54,37.73,Delivered,9,5.0
+KK-2026-0029,2026-01-21,2026-01,KKC-002,Hyderabad,Tier-1,WhatsApp Mini,Wallet,Personal Care,Oat Ceramide Daily Lotion,2,375.0,333.75,0.11,667.5,312.96,37.48,Delivered,18,4.5
+KK-2026-0030,2026-01-22,2026-01,KKC-049,Hyderabad,Tier-1,Mobile App,COD,Beverages,Coconut Water Pack x6,4,270.0,251.1,0.07,1004.4,610.02,57.59,Delivered,13,5.0
+KK-2026-0031,2026-01-23,2026-01,KKC-064,Bengaluru,Tier-1,Mobile App,Wallet,Beverages,Assam Single-Estate Tea 500g,2,280.0,268.8,0.04,537.6,290.45,34.09,Delivered,15,4.9
+KK-2026-0032,2026-01-24,2026-01,KKC-028,Bengaluru,Tier-1,Web Direct,UPI,Organic Snacks,Spiced Trail Mix Jar 250g,2,349.0,314.1,0.1,628.2,331.01,35.96,Delivered,14,4.6
+KK-2026-0033,2026-01-24,2026-01,KKC-020,Mumbai,Tier-1,Mobile App,Card,Beverages,South Filter Coffee Decoction,4,215.0,195.65,0.09,782.6,443.66,34.11,Delivered,16,4.4
+KK-2026-0034,2026-01-24,2026-01,KKC-019,Hyderabad,Tier-1,Mobile App,Card,Fresh Staples,Unpolished Toor Dal 1kg,1,185.0,159.1,0.14,159.1,136.4,34.32,Delivered,17,4.6
+KK-2026-0035,2026-01-25,2026-01,KKC-014,Bengaluru,Tier-1,Web Direct,Card,Home Care,Microfiber Clean Cloth x6,1,220.0,209.0,0.05,209.0,119.39,37.4,Delivered,18,4.7
+KK-2026-0036,2026-01-25,2026-01,KKC-011,Bengaluru,Tier-1,Mobile App,Wallet,Personal Care,Mineral Matte Sunscreen SPF50,2,549.0,505.08,0.08,1010.16,468.73,38.82,Delivered,18,4.4
+KK-2026-0037,2026-01-26,2026-01,KKC-014,Bengaluru,Tier-1,Mobile App,UPI,Tech Accessories,Wired Earphones Mic Pro,3,599.0,539.1,0.1,1617.3,856.02,33.04,Delivered,21,4.0
+KK-2026-0038,2026-01-26,2026-01,KKC-015,Hyderabad,Tier-1,Mobile App,UPI,Personal Care,Mineral Matte Sunscreen SPF50,4,549.0,483.12,0.12,1932.48,927.33,45.81,Delivered,28,3.3
+KK-2026-0039,2026-01-27,2026-01,KKC-006,Indore,Tier-2,WhatsApp Mini,UPI,Home Care,Eco Laundry Detergent 1.5L,1,425.0,365.5,0.14,365.5,223.73,60.93,Delivered,28,3.2
+KK-2026-0040,2026-01-27,2026-01,KKC-010,Delhi NCR,Tier-1,Mobile App,UPI,Organic Snacks,Spiced Trail Mix Jar 250g,4,349.0,314.1,0.1,1256.4,643.17,36.58,Delivered,12,4.8
+KK-2026-0041,2026-01-28,2026-01,KKC-026,Hyderabad,Tier-1,Mobile App,UPI,Beverages,Coconut Water Pack x6,2,270.0,245.7,0.09,491.4,303.3,37.79,Delivered,19,4.5
+KK-2026-0042,2026-01-30,2026-01,KKC-008,Mumbai,Tier-1,Mobile App,Card,Home Care,Eco Laundry Detergent 1.5L,4,425.0,386.75,0.09,1547.0,891.17,48.12,Delivered,36,3.0
+KK-2026-0043,2026-01-31,2026-01,KKC-042,Delhi NCR,Tier-1,WhatsApp Mini,UPI,Organic Snacks,Dark Cacao Protein Bar x4,4,320.0,272.0,0.15,1088.0,622.81,38.28,Delivered,22,4.5
+KK-2026-0044,2026-01-31,2026-01,KKC-012,Jaipur,Tier-2,Mobile App,COD,Tech Accessories,AA Rechargeable Cells x4,3,549.0,477.63,0.13,1432.89,822.68,84.22,Returned,33,2.3
+KK-2026-0045,2026-01-31,2026-01,KKC-070,Chennai,Tier-1,Mobile App,UPI,Personal Care,Niacinamide Gel Cleanser,1,399.0,367.08,0.08,367.08,163.26,36.83,Delivered,19,4.5
+KK-2026-0046,2026-02-01,2026-02,KKC-005,Jaipur,Tier-2,Mobile App,Wallet,Home Care,Natural Citrus Room Mist,3,290.0,263.9,0.09,791.7,481.52,41.27,Delivered,21,4.0
+KK-2026-0047,2026-02-01,2026-02,KKC-052,Hyderabad,Tier-1,Mobile App,UPI,Beverages,Coconut Water Pack x6,1,270.0,251.1,0.07,251.1,145.86,32.98,Delivered,14,4.8
+KK-2026-0048,2026-02-02,2026-02,KKC-026,Hyderabad,Tier-1,Web Direct,UPI,Fresh Staples,Cold-Pressed Mustard Oil 1L,1,240.0,206.4,0.14,206.4,177.55,32.28,Delivered,20,4.6
+KK-2026-0049,2026-02-03,2026-02,KKC-088,Hyderabad,Tier-1,Mobile App,Card,Personal Care,Mineral Matte Sunscreen SPF50,1,549.0,516.06,0.06,516.06,224.72,52.07,Delivered,26,2.5
+KK-2026-0050,2026-02-04,2026-02,KKC-038,Chandigarh,Tier-2,WhatsApp Mini,Card,Personal Care,Niacinamide Gel Cleanser,1,399.0,343.14,0.14,343.14,155.52,41.39,Delivered,16,4.5
+KK-2026-0051,2026-02-06,2026-02,KKC-003,Bengaluru,Tier-1,Referral Link,Wallet,Personal Care,Herbal Rosemary Hair Oil,2,449.0,381.65,0.15,763.3,371.96,52.41,Delivered,42,2.7
+KK-2026-0052,2026-02-07,2026-02,KKC-009,Chennai,Tier-1,Web Direct,UPI,Personal Care,Oat Ceramide Daily Lotion,1,375.0,330.0,0.12,330.0,150.88,36.55,Delivered,12,4.8
+KK-2026-0053,2026-02-07,2026-02,KKC-010,Delhi NCR,Tier-1,WhatsApp Mini,Card,Beverages,Coconut Water Pack x6,2,270.0,251.1,0.07,502.2,290.86,32.33,Delivered,18,4.5
+KK-2026-0054,2026-02-07,2026-02,KKC-082,Chennai,Tier-1,Mobile App,UPI,Home Care,Plant-Based Dish Liquid 1L,2,245.0,225.4,0.08,450.8,262.62,50.16,Delivered,40,1.7
+KK-2026-0055,2026-02-08,2026-02,KKC-014,Bengaluru,Tier-1,Mobile App,Wallet,Beverages,Coconut Water Pack x6,1,270.0,251.1,0.07,251.1,139.47,33.48,Delivered,17,4.4
+KK-2026-0056,2026-02-08,2026-02,KKC-045,Chandigarh,Tier-2,Mobile App,UPI,Home Care,Natural Citrus Room Mist,1,290.0,249.4,0.14,249.4,159.54,56.24,Returned,36,2.4
+KK-2026-0057,2026-02-08,2026-02,KKC-040,Delhi NCR,Tier-1,Mobile App,COD,Personal Care,Mineral Matte Sunscreen SPF50,4,549.0,505.08,0.08,2020.32,932.91,57.39,Delivered,16,4.5
+KK-2026-0058,2026-02-08,2026-02,KKC-001,Bengaluru,Tier-1,Mobile App,UPI,Tech Accessories,20W Fast Wall Adapter,2,699.0,608.13,0.13,1216.26,674.53,38.42,Delivered,20,4.7
+KK-2026-0059,2026-02-09,2026-02,KKC-038,Chandigarh,Tier-2,Mobile App,UPI,Fresh Staples,Sharbati Chakki Atta 5kg,2,295.0,253.7,0.14,507.4,433.26,39.71,Delivered,22,4.7
+KK-2026-0060,2026-02-10,2026-02,KKC-009,Chennai,Tier-1,WhatsApp Mini,UPI,Organic Snacks,Spiced Trail Mix Jar 250g,3,349.0,296.65,0.15,889.95,517.67,37.8,Delivered,17,4.3
+KK-2026-0061,2026-02-10,2026-02,KKC-007,Mumbai,Tier-1,Mobile App,UPI,Organic Snacks,Millet Jaggery Granola 400g,1,299.0,263.12,0.12,263.12,140.77,52.55,Delivered,40,1.8
+KK-2026-0062,2026-02-11,2026-02,KKC-019,Hyderabad,Tier-1,Mobile App,UPI,Home Care,Microfiber Clean Cloth x6,2,220.0,200.2,0.09,400.4,230.83,37.25,Delivered,13,4.5
+KK-2026-0063,2026-02-12,2026-02,KKC-059,Indore,Tier-2,Mobile App,UPI,Tech Accessories,AA Rechargeable Cells x4,2,549.0,488.61,0.11,977.22,540.62,43.7,Returned,20,1.5
+KK-2026-0064,2026-02-12,2026-02,KKC-027,Mumbai,Tier-1,Mobile App,Card,Fresh Staples,Farm Gir Cow Milk 1L,2,92.0,79.12,0.14,158.24,138.33,51.69,Returned,32,2.2
+KK-2026-0065,2026-02-15,2026-02,KKC-008,Mumbai,Tier-1,Web Direct,Card,Fresh Staples,Basmati Aged Rice 2kg,2,310.0,279.0,0.1,558.0,472.53,52.81,Delivered,41,2.8
+KK-2026-0066,2026-02-16,2026-02,KKC-003,Bengaluru,Tier-1,Mobile App,Card,Fresh Staples,Farm Gir Cow Milk 1L,2,92.0,83.72,0.09,167.44,139.89,31.69,Delivered,17,4.7
+KK-2026-0067,2026-02-16,2026-02,KKC-001,Bengaluru,Tier-1,Web Direct,UPI,Beverages,Sparkling Kokum Cooler x4,3,199.0,171.14,0.14,513.42,330.69,36.18,Delivered,19,4.2
+KK-2026-0068,2026-02-16,2026-02,KKC-063,Bengaluru,Tier-1,Mobile App,Card,Tech Accessories,Braided USB-C 65W Cable,2,399.0,339.15,0.15,678.3,402.55,38.46,Delivered,22,3.8
+KK-2026-0069,2026-02-17,2026-02,KKC-040,Delhi NCR,Tier-1,Referral Link,UPI,Tech Accessories,Braided USB-C 65W Cable,1,399.0,375.06,0.06,375.06,202.56,34.16,Delivered,17,4.7
+KK-2026-0070,2026-02-17,2026-02,KKC-006,Indore,Tier-2,Mobile App,UPI,Beverages,Assam Single-Estate Tea 500g,3,280.0,249.2,0.11,747.6,433.81,45.41,Delivered,18,4.6
+KK-2026-0071,2026-02-17,2026-02,KKC-006,Indore,Tier-2,Web Direct,UPI,Personal Care,Niacinamide Gel Cleanser,2,399.0,351.12,0.12,702.24,323.86,44.68,Returned,22,2.1
+KK-2026-0072,2026-02-18,2026-02,KKC-008,Mumbai,Tier-1,WhatsApp Mini,UPI,Fresh Staples,Unpolished Toor Dal 1kg,2,185.0,159.1,0.14,318.2,284.84,35.35,Delivered,23,3.6
+KK-2026-0073,2026-02-18,2026-02,KKC-021,Hyderabad,Tier-1,Mobile App,COD,Fresh Staples,Farm Gir Cow Milk 1L,5,92.0,81.88,0.11,409.4,335.73,62.24,Delivered,15,4.9
+KK-2026-0074,2026-02-19,2026-02,KKC-071,Delhi NCR,Tier-1,Mobile App,Card,Home Care,Natural Citrus Room Mist,1,290.0,275.5,0.05,275.5,146.76,32.74,Delivered,17,4.7
+KK-2026-0075,2026-02-19,2026-02,KKC-010,Delhi NCR,Tier-1,Mobile App,UPI,Fresh Staples,Cold-Pressed Mustard Oil 1L,3,240.0,213.6,0.11,640.8,543.86,35.79,Delivered,20,4.5
+KK-2026-0076,2026-02-19,2026-02,KKC-005,Jaipur,Tier-2,WhatsApp Mini,UPI,Fresh Staples,Cold-Pressed Mustard Oil 1L,1,240.0,225.6,0.06,225.6,178.05,45.26,Delivered,22,4.2
+KK-2026-0077,2026-02-21,2026-02,KKC-003,Bengaluru,Tier-1,WhatsApp Mini,UPI,Personal Care,Bamboo Charcoal Soap x3,2,260.0,234.0,0.1,468.0,206.34,38.01,Delivered,18,4.8
+KK-2026-0078,2026-02-23,2026-02,KKC-104,Chennai,Tier-1,Mobile App,UPI,Fresh Staples,Farm Gir Cow Milk 1L,1,92.0,82.8,0.1,82.8,67.7,37.31,Delivered,12,4.9
+KK-2026-0079,2026-02-24,2026-02,KKC-004,Kochi,Tier-2,Web Direct,UPI,Tech Accessories,Magnetic Phone Desk Stand,1,499.0,429.14,0.14,429.14,254.44,58.4,Delivered,36,2.5
+KK-2026-0080,2026-02-24,2026-02,KKC-003,Bengaluru,Tier-1,Referral Link,Card,Beverages,South Filter Coffee Decoction,5,215.0,199.95,0.07,999.75,552.53,49.59,Delivered,27,4.2
+KK-2026-0081,2026-02-26,2026-02,KKC-011,Bengaluru,Tier-1,Mobile App,Card,Personal Care,Bamboo Charcoal Soap x3,3,260.0,231.4,0.11,694.2,324.74,51.83,Delivered,27,3.2
+KK-2026-0082,2026-02-27,2026-02,KKC-029,Jaipur,Tier-2,Mobile App,UPI,Personal Care,Niacinamide Gel Cleanser,1,399.0,367.08,0.08,367.08,157.09,43.05,Delivered,22,4.1
+KK-2026-0083,2026-02-27,2026-02,KKC-112,Indore,Tier-2,Web Direct,Card,Beverages,Sparkling Kokum Cooler x4,2,199.0,179.1,0.1,358.2,210.25,43.78,Delivered,25,4.4
+KK-2026-0084,2026-02-27,2026-02,KKC-009,Chennai,Tier-1,Web Direct,UPI,Fresh Staples,Farm Gir Cow Milk 1L,2,92.0,80.96,0.12,161.92,131.14,32.12,Delivered,18,4.4
+KK-2026-0085,2026-03-01,2026-03,KKC-004,Kochi,Tier-2,Web Direct,UPI,Fresh Staples,Farm Gir Cow Milk 1L,3,92.0,84.64,0.08,253.92,210.7,40.87,Delivered,18,4.7
+KK-2026-0086,2026-03-02,2026-03,KKC-039,Delhi NCR,Tier-1,WhatsApp Mini,COD,Fresh Staples,Sharbati Chakki Atta 5kg,1,295.0,283.2,0.04,283.2,223.55,71.93,Returned,28,1.9
+KK-2026-0087,2026-03-05,2026-03,KKC-025,Hyderabad,Tier-1,Mobile App,UPI,Organic Snacks,Millet Jaggery Granola 400g,2,299.0,263.12,0.12,526.24,273.21,35.0,Delivered,17,4.7
+KK-2026-0088,2026-03-06,2026-03,KKC-008,Mumbai,Tier-1,Web Direct,UPI,Fresh Staples,Basmati Aged Rice 2kg,4,310.0,291.4,0.06,1165.6,961.17,38.01,Delivered,24,4.2
+KK-2026-0089,2026-03-08,2026-03,KKC-042,Delhi NCR,Tier-1,Mobile App,UPI,Personal Care,Niacinamide Gel Cleanser,2,399.0,335.16,0.16,670.32,335.11,51.9,Delivered,43,2.9
+KK-2026-0090,2026-03-09,2026-03,KKC-041,Chennai,Tier-1,WhatsApp Mini,COD,Organic Snacks,Millet Jaggery Granola 400g,1,299.0,275.08,0.08,275.08,138.24,63.43,Delivered,15,5.0
+KK-2026-0091,2026-03-09,2026-03,KKC-021,Hyderabad,Tier-1,WhatsApp Mini,UPI,Tech Accessories,AA Rechargeable Cells x4,1,549.0,505.08,0.08,505.08,274.23,36.17,Delivered,20,4.1
+KK-2026-0092,2026-03-09,2026-03,KKC-011,Bengaluru,Tier-1,Referral Link,Card,Fresh Staples,Farm Gir Cow Milk 1L,5,92.0,83.72,0.09,418.6,328.45,35.42,Delivered,18,4.7
+KK-2026-0093,2026-03-10,2026-03,KKC-028,Bengaluru,Tier-1,Web Direct,Card,Fresh Staples,Basmati Aged Rice 2kg,4,310.0,285.2,0.08,1140.8,916.48,35.51,Delivered,14,4.6
+KK-2026-0094,2026-03-12,2026-03,KKC-040,Delhi NCR,Tier-1,Mobile App,Card,Fresh Staples,Farm Gir Cow Milk 1L,4,92.0,80.96,0.12,323.84,275.52,46.24,Delivered,30,3.0
+KK-2026-0095,2026-03-12,2026-03,KKC-057,Kochi,Tier-2,Mobile App,UPI,Personal Care,Herbal Rosemary Hair Oil,1,449.0,422.06,0.06,422.06,178.42,42.69,Delivered,15,5.0
+KK-2026-0096,2026-03-14,2026-03,KKC-029,Jaipur,Tier-2,Referral Link,COD,Fresh Staples,Sharbati Chakki Atta 5kg,1,295.0,253.7,0.14,253.7,228.04,69.99,Delivered,18,4.2
+KK-2026-0097,2026-03-15,2026-03,KKC-050,Indore,Tier-2,Mobile App,COD,Home Care,Eco Laundry Detergent 1.5L,3,425.0,361.25,0.15,1083.75,674.97,67.36,Delivered,18,4.3
+KK-2026-0098,2026-03-15,2026-03,KKC-024,Pune,Tier-1,WhatsApp Mini,UPI,Organic Snacks,Dark Cacao Protein Bar x4,3,320.0,288.0,0.1,864.0,470.72,32.75,Delivered,17,4.4
+KK-2026-0099,2026-03-15,2026-03,KKC-012,Jaipur,Tier-2,Referral Link,UPI,Organic Snacks,Millet Jaggery Granola 400g,3,299.0,254.15,0.15,762.45,433.29,43.06,Delivered,17,4.1
+KK-2026-0100,2026-03-16,2026-03,KKC-012,Jaipur,Tier-2,Mobile App,Card,Personal Care,Mineral Matte Sunscreen SPF50,2,549.0,466.65,0.15,933.3,444.07,59.46,Delivered,42,2.7
