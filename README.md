@@ -5,8 +5,8 @@
 **100% synthetic Indian e-commerce CSV dataset, 5 runnable SQLite interview drills, executive Excel/Google Sheets formulas (Botanical Quiet-Luxury design), A/B testing SRM diagnostics, and a 14-pattern DSA spaced-repetition system — built for 2027 freshers (B.Tech, B.Com, BBA, MBA & career switchers).**
 
 [![MIT License](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
+[![Live Interactive Lab](https://img.shields.io/badge/60s_Check_%2B_Live_SQL_Lab-Zero_Signup-2563EB?style=for-the-badge)](https://deskkitindia-arch.github.io/data-analytics-sql-dsa-kit-2027/)
 [![Live Google Sheets Demo](https://img.shields.io/badge/Try_Live_Sample-Google_Sheets_(No_Signup)-14362B?style=for-the-badge)](https://docs.google.com/spreadsheets/d/16tr7azlgiKoS3eK6VMTGNZSOnmacpp8CMDAdMb8I4xc/edit?usp=sharing)
-[![Python 3](https://img.shields.io/badge/Python-Zero_Dependencies-2563EB?style=for-the-badge)](#-run-all-5-sql-interview-drills-in-10-seconds)
 [![SQLite Ready](https://img.shields.io/badge/SQL-SQLite_3_Verified-F59E0B?style=for-the-badge)](#-run-all-5-sql-interview-drills-in-10-seconds)
 
 </div>
@@ -23,7 +23,25 @@ This open-source repository gives you **immediately runnable practice files** wi
 
 ---
 
-## 1. Run All 5 SQL Interview Drills in 10 Seconds
+## 1. Try the Zero-Login Interactive Browser Lab & 1-Click Colab Notebooks
+
+Practice immediately in your browser with **zero installs and zero signup**:
+
+- **60-Second 2027 Data Analyst Reality Check + Shareable Score Card:** [Open Interactive Lab](https://deskkitindia-arch.github.io/data-analytics-sql-dsa-kit-2027/)
+- **Live In-Browser SQLite 3 Lab (5 Auto-Graded KiranKart Drills):** [Open SQL Lab (`#sql`)](https://deskkitindia-arch.github.io/data-analytics-sql-dsa-kit-2027/#sql)
+- **Interactive A/B SRM (χ²) & Simpson's Paradox Simulator:** [Open SRM Lab (`#srm`)](https://deskkitindia-arch.github.io/data-analytics-sql-dsa-kit-2027/#srm)
+- **Google-XYZ Resume Bullet Grader & 4-Phase DSA Roadmap:** [XYZ Grader (`#xyz`)](https://deskkitindia-arch.github.io/data-analytics-sql-dsa-kit-2027/#xyz) · [14 DSA Roadmap (`#dsa`)](https://deskkitindia-arch.github.io/data-analytics-sql-dsa-kit-2027/#dsa)
+
+### Run All 3 Case Studies in 1 Click on Google Colab
+| Case Study Notebook | Concepts Covered | Launch |
+|---|---|---|
+| **01. KiranKart Quick-Commerce P&L & SLA** | SQLite 5 drills, Contribution Margin %, COD vs UPI RTO, SLA rating cliff | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/deskkitindia-arch/data-analytics-sql-dsa-kit-2027/blob/main/notebooks/01_KiranKart_QuickCommerce_SQLite_EDA.ipynb) |
+| **02. VayuCloud B2B SaaS Cohort & NRR** | Logo Retention heatmap, Net Revenue Retention (>100% NRR), Monthly MRR | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/deskkitindia-arch/data-analytics-sql-dsa-kit-2027/blob/main/notebooks/02_VayuCloud_SaaS_Cohort_Churn_NRR.ipynb) |
+| **03. DeccanPulse A/B Test SRM & Paradox** | `scipy.stats.chisquare` Aggregate vs Segment SRM, Fleiss MDE curve, Simpson's Paradox | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/deskkitindia-arch/data-analytics-sql-dsa-kit-2027/blob/main/notebooks/03_DeccanPulse_AB_Test_SRM_Simpsons_Paradox.ipynb) |
+
+---
+
+## 2. Run All 5 SQL Interview Drills Locally in 10 Seconds
 
 This repo includes a **100-row synthetic Indian quick-commerce dataset** (`datasets/starter_kirankart_100.csv`) and **5 verified SQLite / ANSI-SQL interview drills** (`sql/starter_sqlite_5_drills.sql`).
 
