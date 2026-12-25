@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeskKit India — 60s Data Analyst Check, Live SQLite, A/B SRM &amp; DSA Lab (2027)</title>
+  <meta name="description" content="Are you actually ready for 2027 Indian Data Analyst &amp; SDE interviews? Take the 60-second readiness check, run live SQLite drills in your browser, catch A/B SRM traps, grade resume bullets, and plan 14 DSA patterns — 100% free, zero signup." />
+  <meta property="og:title" content="60-Second 2027 Data Analyst Reality Check &amp; Free SQL Lab — DeskKit India" />
+  <meta property="og:description" content="Test your SQL, JOINs, A/B SRM &amp; Unit Economics in 60 seconds, download your Score Card, and practice live SQLite in your browser — 100% free, zero login." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <!-- Floating Apple-style Top Bar with Spring Sliding Pill -->
+    <header class="top-bar">
+      <a class="brand" href="#quiz" id="brand-home-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>DeskKit India</span>
+      </a>
+
+      <nav class="seg-control" id="seg-nav" role="tablist" aria-label="Interactive Lab Modules">
+        <span class="seg-indicator" id="seg-indicator" aria-hidden="true"></span>
+        <button class="seg-btn active" role="tab" aria-selected="true" data-tab="quiz" id="tab-btn-quiz">60s Check</button>
+        <button class="seg-btn" role="tab" aria-selected="false" data-tab="sql" id="tab-btn-sql">SQL Lab</button>
+        <button class="seg-btn" role="tab" aria-selected="false" data-tab="srm" id="tab-btn-srm">A/B SRM</button>
+        <button class="seg-btn" role="tab" aria-selected="false" data-tab="xyz" id="tab-btn-xyz">XYZ Resume</button>
+        <button class="seg-btn" role="tab" aria-selected="false" data-tab="dsa" id="tab-btn-dsa">14 DSA</button>
+      </nav>
+
+      <a class="kit-pill" href="https://topmate.io/deskkitindia/2446813" target="_blank" rel="noopener">Full Kit &middot; ₹99</a>
+    </header>
+
+    <!-- Single Luminous Frosted-Glass Stage -->
+    <main class="glass-stage">
+      <!-- ==================== TAB 1 (DEFAULT HOOK): 60-SEC READINESS CHECK ==================== -->
+      <section class="tab-panel active" id="panel-quiz" role="tabpanel" aria-labelledby="tab-btn-quiz">
+        <div class="stage-top">
+          <div class="quiz-meter-wrap">
+            <div class="quiz-progress-track">
+              <div class="quiz-progress-fill" id="quiz-progress-fill" style="width: 16.6%"></div>
+            </div>
+            <span class="muted small" id="quiz-step-label">1 / 6</span>
+          </div>
+          <span class="live-badge" id="quiz-tier-badge">Zero Signup &middot; 60s</span>
+        </div>
+
+        <!-- Quiz Active Flow Screen (Zero upfront form friction!) -->
+        <div id="quiz-active-screen">
+          <h1>Are You Ready for 2027 Data Analyst Interviews?</h1>
+          <p class="sub">Tap your answer across 6 real Indian screening traps (SQL, JOINs, A/B SRM, Unit Econ, SaaS NRR &amp; Excel) to get your instant Readiness Score Card.</p>
+
+          <div class="quiz-stage-box" id="quiz-stage-box">
+            <div class="quiz-skill-tag" id="quiz-q-skill">SQL Execution Order</div>
+            <h2 id="quiz-q-text" class="quiz-q-heading"></h2>
+            <div id="quiz-q-options" class="quiz-options-list"></div>
+          </div>
+
+          <div class="quiz-nav-bar">
+            <button type="button" class="btn-soft" id="btn-quiz-prev">&larr; Back</button>
+            <span class="muted small" id="quiz-progress-hint">Tap any option to advance &middot; or jump straight to <button type="button" class="link-btn accent-inline" data-jump="sql">Live SQLite Lab &rarr;</button></span>
+            <button type="button" class="btn-blue" id="btn-quiz-next">Next &rarr;</button>
+          </div>
+        </div>
+
+        <!-- Score Card Result Screen -->
+        <div id="quiz-result-screen" class="hidden">
+          <div class="quiz-res-grid">
+            <div>
+              <div class="kicker-row">2027 Interview Readiness Result</div>
+              <h1 id="quiz-result-title"><span id="quiz-score-counter">0</span>/100</h1>
+              <p class="sub" id="quiz-result-sub">Personalize your name below, download your 1080&times;1080 Score Card, or challenge a friend on WhatsApp.</p>
+
+              <div class="name-row">
+                <input type="text" id="quiz-user-name" maxlength="26" placeholder="Add your name to Score Card (optional)" />
+              </div>
+
+              <div class="share-stack">
+                <button type="button" class="btn-blue" id="btn-download-card">Download Score Card PNG</button>
+                <a class="btn-wa" id="btn-whatsapp-share" href="#" target="_blank" rel="noopener">Challenge on WhatsApp</a>
+              </div>
+
+              <div class="smart-handoff" id="quiz-smart-handoff">
+                <span class="handoff-lbl" id="quiz-handoff-text">Put your skills to the test on real Indian orders:</span>
+                <div class="btn-group mt-12">
+                  <button type="button" class="btn-soft" id="btn-quiz-handoff" data-jump="sql">Open Live SQLite Lab &rarr;</button>
+                  <button type="button" class="btn-soft" id="btn-quiz-reset">Retake</button>
+                </div>
+              </div>
+
+              <button type="button" class="link-btn mt-16" id="btn-toggle-review">▸ Review All 6 Answers &amp; Explanations</button>
+              <div id="quiz-explanations" class="feedback-clean hidden mt-12"></div>
+            </div>
+
+            <div class="canvas-wrap" id="score-card-wrap">
+              <canvas id="score-card-canvas" width="1080" height="1080"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="stage-footer">
+          <span class="muted small">Best Score: <strong id="hero-quiz-score">—</strong> &middot; 100% browser-side, zero data uploaded</span>
+          <div class="foot-links">
+            <a href="https://docs.google.com/spreadsheets/d/16tr7azlgiKoS3eK6VMTGNZSOnmacpp8CMDAdMb8I4xc/edit?usp=sharing" target="_blank" rel="noopener">Free Live Sheet</a>
+            <a class="accent-link" href="https://topmate.io/deskkitindia/2446813" target="_blank" rel="noopener">Full 3-Project Kit (₹99) &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: LIVE SQLITE LAB ==================== -->
+      <section class="tab-panel" id="panel-sql" role="tabpanel" aria-labelledby="tab-btn-sql">
+        <div class="stage-top">
+          <div class="pill-row" id="sql-drill-pills" role="group" aria-label="SQL Drills"></div>
+          <span class="live-badge" id="sql-engine-status">Loading SQLite&hellip;</span>
+        </div>
+
+        <div class="kicker-row">
+          <span id="sql-diff-badge">Easy</span> &middot; <span id="sql-concept-tag">Filtering &amp; Aggregation</span>
+          <span class="solved-inline hidden" id="sql-solved-badge">&#10003; Solved</span>
+        </div>
+        <h1 id="sql-drill-title">Delivered Net Revenue &amp; AOV</h1>
+        <p class="sub" id="sql-drill-prompt"></p>
+
+        <div class="editor-glass">
+          <textarea id="sql-editor" class="sql-textarea" spellcheck="false" aria-label="SQLite query editor"></textarea>
+          <div class="ed-bar">
+            <div class="btn-group">
+              <button type="button" class="btn-blue" id="btn-sql-grade">Verify Answer</button>
+              <button type="button" class="btn-soft" id="btn-sql-run">Run Query</button>
+            </div>
+            <div class="helper-links">
+              <button type="button" class="link-btn" id="btn-toggle-hint">Hint</button>
+              <span>&middot;</span>
+              <button type="button" class="link-btn" id="btn-toggle-schema">Schema (20)</button>
+              <span>&middot;</span>
+              <button type="button" class="link-btn" id="btn-preview-rows">Sample</button>
+              <span>&middot;</span>
+              <button type="button" class="link-btn" id="btn-sql-solution">Solution</button>
+              <span>&middot;</span>
+              <button type="button" class="link-btn" id="btn-sql-reset">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="drawer-box hidden" id="sql-hint-box"></div>
+        <div class="drawer-box hidden" id="sql-schema-box"></div>
+
+        <div class="grade-line hidden" id="sql-grade-banner"></div>
+        <div class="out-meta-row">
+          <span class="muted small" id="sql-expected-shape"></span>
+          <span class="muted small" id="sql-exec-meta">Ctrl + Enter to run</span>
+        </div>
+        <div id="sql-results-wrap" class="results-zone"></div>
+
+        <div class="stage-footer">
+          <span class="muted small">Progress: <strong id="hero-sql-solved">0/5</strong> starter drills solved &middot; 100% browser SQLite</span>
+          <div class="foot-links">
+            <a href="https://docs.google.com/spreadsheets/d/16tr7azlgiKoS3eK6VMTGNZSOnmacpp8CMDAdMb8I4xc/edit?usp=sharing" target="_blank" rel="noopener">Free Live Google Sheet</a>
+            <a class="accent-link" href="https://topmate.io/deskkitindia/2446813" target="_blank" rel="noopener">All 30 Drills + Excel Kit (₹99) &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 3: A/B SRM & SIMPSON'S PARADOX ==================== -->
+      <section class="tab-panel" id="panel-srm" role="tabpanel" aria-labelledby="tab-btn-srm">
+        <div class="stage-top">
+          <div class="pill-row">
+            <button type="button" class="d-pill active" data-srm-view="detector">SRM Detector (χ²)</button>
+            <button type="button" class="d-pill" data-srm-view="paradox">Simpson&rsquo;s Paradox Sim</button>
+          </div>
+          <span class="live-badge" id="srm-top-badge">SRM FAIL</span>
+        </div>
+
+        <div id="srm-view-detector">
+          <h1>Sample Ratio Mismatch (χ²) Detector</h1>
+          <p class="sub">Check whether observed Control vs. Variant user counts match your expected traffic split. If <code>p &lt; 0.001</code>, randomization broke — invalidate before calling a winner.</p>
+
+          <div class="preset-pills">
+            <button type="button" class="chip-pill" data-srm-preset="healthy">Healthy 50 / 50</button>
+            <button type="button" class="chip-pill" data-srm-preset="android">Android SDK Bug (SRM Fail)</button>
+            <button type="button" class="chip-pill" data-srm-preset="redirect">iOS Redirect Drop</button>
+          </div>
+
+          <div class="input-strip-3">
+            <label class="clean-field">
+              <span>Control Users (N<sub>C</sub>)</span>
+              <input type="number" id="srm-nc" value="50000" min="10" max="5000000" step="100" />
+            </label>
+            <label class="clean-field">
+              <span>Variant Users (N<sub>T</sub>)</span>
+              <input type="number" id="srm-nt" value="48200" min="10" max="5000000" step="100" />
+            </label>
+            <label class="clean-field">
+              <span>Expected Split</span>
+              <select id="srm-split">
+                <option value="0.50" selected>50 / 50</option>
+                <option value="0.70">70 / 30</option>
+                <option value="0.80">80 / 20</option>
+                <option value="0.90">90 / 10</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="split-meter">
+            <div class="split-labels">
+              <span id="srm-obs-c-lbl">Control: 50.92%</span>
+              <span id="srm-obs-t-lbl">Variant: 49.08%</span>
+            </div>
+            <div class="split-track">
+              <div class="split-c" id="srm-bar-c" style="width:50.92%"></div>
+              <div class="split-t" id="srm-bar-t" style="width:49.08%"></div>
+            </div>
+          </div>
+
+          <div class="out-strip-3">
+            <div class="stat-tile"><span>Chi-Square (χ²)</span><strong id="srm-chi2">32.99</strong></div>
+            <div class="stat-tile"><span>Exact p-value</span><strong id="srm-pval">&lt; 0.0001</strong></div>
+            <div class="stat-tile"><span>Excel / Sheets Formula</span><strong class="mono-val" id="srm-formula">=CHIDIST(32.99, 1)</strong></div>
+          </div>
+
+          <div class="insight-note" id="srm-explanation"></div>
+        </div>
+
+        <div id="srm-view-paradox" class="hidden">
+          <h1>Simpson&rsquo;s Paradox &amp; Segment SRM</h1>
+          <p class="sub">See how Variant B can beat Control A in <strong>both</strong> Tier-1 and Tier-2 Indian cities yet still lose overall when a skewed 80/20 rollout breaks city randomization.</p>
+
+          <div class="sliders-clean">
+            <div class="slider-item">
+              <div class="slider-head"><span>Variant B Traffic in Tier-2 Cities</span><strong id="sp-mix-val">80%</strong></div>
+              <input type="range" id="sp-t2-share" min="20" max="85" value="80" />
+            </div>
+            <div class="slider-item">
+              <div class="slider-head"><span>Tier-1 Lift (Variant B vs A)</span><strong id="sp-lift1-val">+2.0 pp</strong></div>
+              <input type="range" id="sp-lift1" min="-3" max="6" step="0.5" value="2" />
+            </div>
+            <div class="slider-item">
+              <div class="slider-head"><span>Tier-2 Lift (Variant B vs A)</span><strong id="sp-lift2-val">+2.0 pp</strong></div>
+              <input type="range" id="sp-lift2" min="-3" max="6" step="0.5" value="2" />
+            </div>
+          </div>
+
+          <div id="sp-bars" class="sp-list"></div>
+
+          <div class="out-strip-2">
+            <div class="stat-tile"><span>Aggregate SRM χ²</span><strong id="sp-agg-srm">0.00 (Clean)</strong></div>
+            <div class="stat-tile"><span>Segment SRM χ² (Tier-1/2)</span><strong id="sp-seg-srm">3,600.0 (FAIL)</strong></div>
+          </div>
+
+          <div class="insight-note" id="sp-verdict-box"></div>
+        </div>
+
+        <div class="stage-footer">
+          <span class="muted small">Universal <code>=CHIDIST</code> formula &middot; works identically in Excel &amp; Google Sheets</span>
+          <div class="foot-links">
+            <a href="https://topmate.io/deskkitindia/2446807" target="_blank" rel="noopener">Free Starter Pack (₹0)</a>
+            <a class="accent-link" href="https://topmate.io/deskkitindia/2446813" target="_blank" rel="noopener">Full A/B + Fleiss MDE Kit (₹99) &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 4: GOOGLE-XYZ RESUME GRADER ==================== -->
+      <section class="tab-panel" id="panel-xyz" role="tabpanel" aria-labelledby="tab-btn-xyz">
+        <div class="stage-top">
+          <div class="preset-pills mb-0">
+            <button type="button" class="chip-pill" data-xyz-preset="weak">Weak Bullet</button>
+            <button type="button" class="chip-pill" data-xyz-preset="medium">Average SQL</button>
+            <button type="button" class="chip-pill" data-xyz-preset="strong">Strong XYZ</button>
+          </div>
+          <span class="live-badge" id="xyz-grade-pill">Ready to Grade</span>
+        </div>
+
+        <h1>Google-XYZ Resume Bullet Grader</h1>
+        <p class="sub">Accomplished <strong>[X]</strong> as measured by <strong>[Y]</strong>, by doing <strong>[Z]</strong>. Paste any Data or Business Analyst project bullet below for instant scoring and rewrite fixes.</p>
+
+        <div class="editor-glass">
+          <textarea id="xyz-input" class="xyz-textarea" rows="4" placeholder="Paste a resume project bullet (or click one of the 3 presets above)..."></textarea>
+          <div class="ed-bar">
+            <button type="button" class="btn-blue" id="btn-xyz-grade">Grade Bullet</button>
+            <span class="muted small" id="xyz-word-count">0 words (ideal: 18–32)</span>
+          </div>
+        </div>
+
+        <div id="xyz-results-area" class="hidden">
+          <div class="out-strip-3">
+            <div class="stat-tile"><span>Recruiter Score</span><strong id="xyz-total-score">0 / 100</strong></div>
+            <div class="stat-tile"><span>Letter Grade</span><strong id="xyz-letter-grade">—</strong></div>
+            <div class="stat-tile"><span>Session Best</span><strong id="hero-xyz-score">—</strong></div>
+          </div>
+
+          <div class="rubric-clean" id="xyz-rubric-bars"></div>
+          <div class="feedback-clean" id="xyz-feedback-list"></div>
+
+          <div class="rewrite-strip">
+            <div class="rewrite-head">
+              <strong>Suggested Google-XYZ Upgrade</strong>
+              <button type="button" class="link-btn" id="btn-xyz-copy">Copy Template</button>
+            </div>
+            <p id="xyz-rewrite-text" class="rewrite-p"></p>
+          </div>
+        </div>
+
+        <div class="stage-footer">
+          <span class="muted small">100% browser rubric &middot; nothing uploaded</span>
+          <div class="foot-links">
+            <a href="https://youtu.be/kt0NBUKobys" target="_blank" rel="noopener">5-Min Walkthrough</a>
+            <a class="accent-link" href="https://topmate.io/deskkitindia/2446813" target="_blank" rel="noopener">12 Ready XYZ Bullets in Playbook (₹99) &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 5: 14 DSA PATTERNS — SAMPLE C (4-PHASE ROADMAP) ==================== -->
+      <section class="tab-panel" id="panel-dsa" role="tabpanel" aria-labelledby="tab-btn-dsa">
+        <div class="stage-top">
+          <div class="pill-row">
+            <button type="button" class="d-pill" data-dsa-days="30">30d</button>
+            <button type="button" class="d-pill active" data-dsa-days="60">60d</button>
+            <button type="button" class="d-pill" data-dsa-days="90">90d</button>
+            <span class="pill-sep" aria-hidden="true"></span>
+            <button type="button" class="d-pill" data-dsa-hrs="1">1h/d</button>
+            <button type="button" class="d-pill active" data-dsa-hrs="2">2h/d</button>
+            <button type="button" class="d-pill" data-dsa-hrs="3">3h/d</button>
+          </div>
+          <span class="live-badge" id="dsa-feasibility-pill">0% Mastered &middot; On Track</span>
+        </div>
+
+        <h1>4-Phase Placement Roadmap (120 Prompts)</h1>
+        <p class="sub">Focus on one phase at a time (3–4 topics max). Tap the confidence dots on any pattern to auto-schedule your <code>+3d / +7d / +21d</code> spaced-repetition cycle.</p>
+
+        <!-- 4 Clickable Phase Milestone Cards -->
+        <div class="phase-grid" id="dsa-phase-grid" role="tablist" aria-label="DSA Study Phases"></div>
+
+        <!-- Active Phase Rows (Only 3-4 Calm Rows Visible!) -->
+        <div class="roadmap-rows" id="dsa-roadmap-rows"></div>
+
+        <!-- Calm Pace & Quick Actions Bar -->
+        <div class="roadmap-meta-bar">
+          <span class="muted small" id="dsa-pace-summary">120 prompts left &middot; 2.0/day pace</span>
+          <div class="helper-links">
+            <button type="button" class="link-btn" id="btn-dsa-toggle-ref">▸ Big-O Sheet &amp; Excel Formula</button>
+            <span>&middot;</span>
+            <button type="button" class="link-btn" id="btn-dsa-mid">Load Mid-Prep</button>
+            <span>&middot;</span>
+            <button type="button" class="link-btn" id="btn-dsa-reset">Reset</button>
+          </div>
+        </div>
+
+        <!-- Collapsible Big-O & Spaced-Repetition Formula Drawer -->
+        <div id="dsa-ref-drawer" class="drawer-box hidden">
+          <div class="formula-clean" style="margin-bottom:16px;">
+            <span class="muted small">Universal Excel / Google Sheets Spaced-Repetition Formula:</span>
+            <code>=IF(OR(F5="Solved",F5="Revising",F5="Mastered"),IF(G5="","",IF(H5&lt;=2,G5+3,IF(H5=3,G5+7,G5+21))),"")</code>
+          </div>
+          <div class="bigo-wrap">
+            <div class="muted small" style="margin-bottom:8px; font-weight:600;">OA Input Constraint &rarr; Target Big-O Cheat Sheet</div>
+            <table class="clean-table">
+              <thead><tr><th>Input n</th><th>Safe Complexity</th><th>Typical Pattern</th></tr></thead>
+              <tbody>
+                <tr><td><code>n &le; 12</code></td><td><code>O(n!)</code></td><td>Permutations / TSP</td></tr>
+                <tr><td><code>n &le; 20–22</code></td><td><code>O(2<sup>n</sup>)</code></td><td>Backtracking / Bitmask DP</td></tr>
+                <tr><td><code>n &le; 500</code></td><td><code>O(n<sup>3</sup>)</code></td><td>Floyd-Warshall / Interval DP</td></tr>
+                <tr><td><code>n &le; 3,000</code></td><td><code>O(n<sup>2</sup>)</code></td><td>2D DP / Nested Scans</td></tr>
+                <tr><td><code>n &le; 10<sup>5</sup></code></td><td><code>O(n log n)</code></td><td>Binary Search, Heap, Merge Sort</td></tr>
+                <tr><td><code>n &le; 10<sup>6</sup></code></td><td><code>O(n)</code></td><td>HashMap, Sliding Window, Mono Stack</td></tr>
+                <tr><td><code>n &ge; 10<sup>9</sup></code></td><td><code>O(log n)</code></td><td>Binary Search on Answer, Math</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="stage-footer">
+          <span class="muted small" id="dsa-next-phase-hint">120 Patterns + 40 CS Core + 100-Row Job CRM in Excel &amp; Sheets</span>
+          <div class="foot-links">
+            <a href="https://topmate.io/deskkitindia/2454293" target="_blank" rel="noopener">Free DSA Starter (₹0)</a>
+            <a class="accent-link" href="https://topmate.io/deskkitindia/2444879" target="_blank" rel="noopener">Full 120-Pattern Kit (₹149) &rarr;</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="quiet-footer">
+      <span>DeskKit India &middot; Open-Source Interactive Lab (MIT License &middot; 100% Synthetic Data)</span>
+      <div class="foot-links">
+        <a href="https://github.com/deskkitindia-arch/data-analytics-sql-dsa-kit-2027" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://youtu.be/kt0NBUKobys" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://topmate.io/deskkitindia" target="_blank" rel="noopener">Topmate</a>
+        <a href="./partners/demo.html">Creator Demo</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./vendor/sql-wasm.js"></script>
+  <script src="./data/starter_dataset.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
